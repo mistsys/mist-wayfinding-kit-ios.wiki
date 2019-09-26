@@ -43,7 +43,7 @@ Related Link:  [Jibestream](https://www.jibestream.com/)
 #### In Action
 Here is a screenshot of navigation in action using Mist Wayfinding Kit.
 
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/jmap_touch_nav.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/jmap_touch_nav.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
@@ -71,32 +71,32 @@ pod 'JMapiOSSDK', :git => 'https://github.com/Jibestream/JMap-iOS-SDK-Pod.git'
 #### Steps to create a Mist location enabled iOS application
 
 * Create a Single View App project in Xcode.
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/create_app_1.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/create_app_1.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
 * Enter Product name, Organization name and Identifier
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/create_app_2.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/create_app_2.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
 * Select your project in the project navigator, then go to PROJECT -> `Name of your project` -> Build Settings (tab) -> Build Options -> Enable Bitcode and set it to **`NO`**
 
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/bitcode_no.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/bitcode_no.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
 * Drag and Drop the **`Mist Core SDK`** and **`Mist Wayfinding Kit`**  frameworks in xCode project and select **`Copy items if needed`**( the framework can be found [here](https://github.com/mistsys/mist-wayfinding-kit-ios/tree/master/Frameworks), extract the zip and get .framework before using it in your project)
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/framework_drop.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/framework_drop.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
 * Here is how the project navigator should look like after the frameworks are added.
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/project_structure.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/project_structure.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
@@ -105,13 +105,13 @@ pod 'JMapiOSSDK', :git => 'https://github.com/Jibestream/JMap-iOS-SDK-Pod.git'
 
 * click + to add the required frameworks
 
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/embeded.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/embeded.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
 * Select both **`MistSDK.framework`** and **`MSTWayfindingKit.framework`** and select Add.    
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/embeded_lib_add.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/embeded_lib_add.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
@@ -119,20 +119,20 @@ pod 'JMapiOSSDK', :git => 'https://github.com/Jibestream/JMap-iOS-SDK-Pod.git'
 * Close the Xcode project
 * Open a terminal and go to the project’s directory
 
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/terminal_directory.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/terminal_directory.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
 * Do **`pod init`**. Make sure you have installed cocoapod in your system. You can follow this [link](https://guides.cocoapods.org/using/getting-started.html#getting-started) to install cocoapod. 
 
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/pod_init.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/pod_init.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
 * After **`pod init`**, you will see a **`podfile`** in your project directory
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/podfile_directory.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/podfile_directory.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
@@ -143,31 +143,31 @@ pod 'JMapiOSSDK', :git => 'https://github.com/Jibestream/JMap-iOS-SDK-Pod.git'
 pod 'JMapiOSSDK', :git => 'https://github.com/Jibestream/JMap-iOS-SDK-Pod.git' 
 ```
 
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/podfile.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/podfile.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
 * Go to terminal and run **`pod install`**
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/pod_install.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/pod_install.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
 * If `pod install` successfully gets installed you will see something like this on terminal
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/pod_install_after.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/pod_install_after.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
 * If you see your project structure in finder, you will notice .xcworkspace is created. Use this to open our new project workspace now.
- <img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/xcworkspace.PNG" width="50%" height="50%">
+ <img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/xcworkspace.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
 * You will see the below structure in your Xcode when you open the project with .xcworkspace
- <img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/xcworkspace2.PNG" width="50%" height="50%">
+ <img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/xcworkspace2.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
@@ -209,7 +209,7 @@ override func viewDidLoad() {
 <br/>
 
 * The map will show with the location as blue dot
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/mistmap_sample.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/mistmap_sample.PNG" width="50%" height="50%">
 
 <br/>
 
@@ -221,27 +221,27 @@ override func viewDidLoad() {
 * Provide the jibestream details in Mist portal under Wayfinding third party Integration.
   * Go to Location -> Live view in your Mist Portal dashboard
 
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/live_view.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/live_view.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
   * Select the site and the map whose jibestream detail you want to enter, then click on `Wayfinding Paths` button 
 
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/live_view_buttons.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/live_view_buttons.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
   * Select `Third Party Integration` 
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/third_party_integration.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/third_party_integration.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
   * Now select `jibestream` as a vendor and add all the jibestream specific details.
 
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/thirdparty_integration.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/thirdparty_integration.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
@@ -264,26 +264,26 @@ override func viewDidLoad() {
 <br/>
 
 * The Jibestream map will show with the location as blue dot
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/jmap_sample.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/jmap_sample.PNG" width="50%" height="50%">
 
 <br/>
 
 #### Steps to Navigate using Jibestream map
 
 * You can search for directory and navigate to it just by selecting it and starting navigation.
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/jmap_dest.jpg" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/jmap_dest.jpg" width="50%" height="50%">
 
 <br/>
 <br/>
 
 * You can also navigate by clicking on the Map and selecting the navigable area and tapping `Navigate`
  
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/jmap_touch.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/jmap_touch.PNG" width="50%" height="50%">
 
 <br/>
 <br/>
 
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/jmap_touch_nav.PNG" width="50%" height="50%">
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/jmap_touch_nav.PNG" width="50%" height="50%">
 
 <br/>
 
@@ -323,7 +323,7 @@ override func viewDidLoad() {
 <br/>
 
 * To showcase the navigation programmatically to a certain random location we have created 2 buttons, one to Navigate and one to stop navigation.
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/basic_app_layout.PNG" width="50%" height="50%"> 
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/basic_app_layout.PNG" width="50%" height="50%"> 
 
 <br/>
 <br/>
@@ -342,7 +342,7 @@ override func viewDidLoad() {
 
 * The silent navigation will look like below without the red `End Navigation` button which is there for `Touch for Navigation`.
 
-<img src="https://github.com/mistsys/iOS-Map-Widget/blob/master/Assets/jmap_nav_prog_start.jpg" width="50%" height="50%"> 
+<img src="https://github.com/mistsys/mist-wayfinding-kit-ios/blob/master/Assets/jmap_nav_prog_start.jpg" width="50%" height="50%"> 
 
 <br/>
 <br/>
